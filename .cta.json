@@ -1,0 +1,30 @@
+{
+  "projectName": "resize",
+  "mode": "file-router",
+  "typescript": true,
+  "packageManager": "bun",
+  "includeExamples": false,
+  "tailwind": true,
+  "addOnOptions": {
+    "drizzle": {
+      "database": "sqlite"
+    }
+  },
+  "envVarValues": {},
+  "git": true,
+  "routerOnly": false,
+  "version": 1,
+  "framework": "react-cra",
+  "chosenAddOns": [
+    "biome",
+    "workos",
+    "compiler",
+    "db",
+    "drizzle",
+    "oRPC",
+    "shadcn",
+    "t3env",
+    "posthog",
+    "tanstack-query"
+  ]
+}

@@ -1,0 +1,18 @@
+"$schema" = "node_modules/wrangler/config-schema.json"
+name = "resizer"
+pages_build_output_dir = ".output/dist"
+compatibility_date = "2026-02-27"
+compatibility_flags = ["nodejs_compat"]
+main = "@tanstack/react-start/server-entry"
+
+[observability]
+enabled = true
+
+[[r2_buckets]]
+binding = "RESIZER_BUCKET"
+bucket_name = "resizer-bucket"
+
+[[d1_databases]]
+binding = "RESIZER_DB"
+database_name = "resizer-db"
+database_id = "195b451c-78d5-4506-9b0c-d904cc0de98f"
